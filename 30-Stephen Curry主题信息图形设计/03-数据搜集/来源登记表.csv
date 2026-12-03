@@ -1,0 +1,6 @@
+﻿source_id,资料类别,机构或作者,资料标题,原始链接,发布日期,采集日期,数据截止日,本地文件位置,核对状态
+S001,公用数据集,NBA,库里基础统计,https://www.nba.com/stats/player/201939/traditional,,,,,入口已登记，待导出
+S002,公用数据集,NBA,库里高阶统计,https://www.nba.com/stats/player/201939/advanced,,,,,入口已登记，待导出
+S003,文本文献,NBA,统计指标词典,https://www.nba.com/stats/help/glossary,,,,,释义入口
+S004,文本文献,金州勇士队,库里成为 NBA 生涯三分命中纪录保持者,https://www.nba.com/warriors/news/curry-nba-3point-leader-20211214,2021-12-14,,,,E001 的报道依据
+S005,公用数据集,FIBA,巴黎奥运会男篮决赛法国对美国,https://www.fiba.basketball/en/events/mens-olympic-basketball-tournament-paris-2024/games/122608-FRA-USA,,,,,扩展图入口，待提取
